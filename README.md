@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 22 Solved
+## Progress Summary: 23 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -16,6 +16,7 @@
 | maximum-depth-of-binary-tree | Maximum Depth of Binary Tree | Easy | python | [Problem](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | [Solution](./solutions/Easy/0104-maximum-depth-of-binary-tree/solution.py) |
 | merge-k-sorted-lists | Merge k Sorted Lists | Hard | python | [Problem](https://leetcode.com/problems/merge-k-sorted-lists/) | [Solution](./solutions/Hard/0023-merge-k-sorted-lists/solution.py) |
 | minimum-depth-of-binary-tree | Minimum Depth of Binary Tree | Easy | python | [Problem](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | [Solution](./solutions/Easy/0111-minimum-depth-of-binary-tree/solution.py) |
+| minimum-window-substring | Minimum Window Substring | Hard | python | [Problem](https://leetcode.com/problems/minimum-window-substring/) | [Solution](./solutions/Hard/0076-minimum-window-substring/solution.py) |
 | n-queens | N-Queens | Hard | python | [Problem](https://leetcode.com/problems/n-queens/) | [Solution](./solutions/Hard/0051-n-queens/solution.py) |
 | pascals-triangle | Pascal's Triangle | Easy | python | [Problem](https://leetcode.com/problems/pascals-triangle/) | [Solution](./solutions/Easy/0118-pascals-triangle/solution.py) |
 | pascals-triangle-ii | Pascal's Triangle II | Easy | python | [Problem](https://leetcode.com/problems/pascals-triangle-ii/) | [Solution](./solutions/Easy/0119-pascals-triangle-ii/solution.py) |
