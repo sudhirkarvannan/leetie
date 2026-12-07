@@ -3,8 +3,8 @@
 # Difficulty: Medium
 # Tags     : Tree, Breadth-First Search, Binary Tree
 # Link     : https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/
-# Runtime  : 0 ms (beats 0%)
-# Memory   : 12096000 (beats 0%)
+# Runtime  : 1 ms (beats 24%)
+# Memory   : 12704000 (beats 12%)
 # Language : python
 # Copyright: (c) 2026 sudhirpvt00-cmd. All rights reserved.
 # Synced by: leetie
