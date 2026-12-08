@@ -3,8 +3,8 @@
 # Difficulty: Hard
 # Tags     : Array, Hash Table
 # Link     : https://leetcode.com/problems/first-missing-positive/
-# Runtime  : 0 ms (beats 0%)
-# Memory   : 12376000 (beats 0%)
+# Runtime  : 96 ms (beats 46%)
+# Memory   : 20324000 (beats 36%)
 # Language : python
 # Copyright: (c) 2026 sudhirpvt00-cmd. All rights reserved.
 # Synced by: leetie
