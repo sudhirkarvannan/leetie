@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 24 Solved
+## Progress Summary: 25 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -27,6 +27,7 @@
 | populating-next-right-pointers-in-each-node-ii | Populating Next Right Pointers in Each Node II | Medium | python | [Problem](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/) | [Solution](./solutions/Medium/0117-populating-next-right-pointers-in-each-node-ii/solution.py) |
 | regular-expression-matching | Regular Expression Matching | Hard | python | [Problem](https://leetcode.com/problems/regular-expression-matching/) | [Solution](./solutions/Hard/0010-regular-expression-matching/solution.py) |
 | scramble-string | Scramble String | Hard | python | [Problem](https://leetcode.com/problems/scramble-string/) | [Solution](./solutions/Hard/0087-scramble-string/solution.py) |
+| substring-with-concatenation-of-all-words | Substring with Concatenation of All Words | Hard | python | [Problem](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | [Solution](./solutions/Hard/0030-substring-with-concatenation-of-all-words/solution.py) |
 | two-sum | Two Sum | Easy | c | [Problem](https://leetcode.com/problems/two-sum/) | [Solution](./solutions/Easy/0001-two-sum/solution.c) |
 | valid-number | Valid Number | Hard | python | [Problem](https://leetcode.com/problems/valid-number/) | [Solution](./solutions/Hard/0065-valid-number/solution.py) |
 | valid-palindrome | Valid Palindrome | Easy | python | [Problem](https://leetcode.com/problems/valid-palindrome/) | [Solution](./solutions/Easy/0125-valid-palindrome/solution.py) |
