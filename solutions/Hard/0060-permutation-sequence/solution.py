@@ -3,8 +3,8 @@
 # Difficulty: Hard
 # Tags     : Math, Recursion
 # Link     : https://leetcode.com/problems/permutation-sequence/
-# Runtime  : 0 ms (beats 0%)
-# Memory   : 12240000 (beats 0%)
+# Runtime  : 0 ms (beats 100%)
+# Memory   : 12040000 (beats 82%)
 # Language : python
 # Copyright: (c) 2026 sudhirpvt00-cmd. All rights reserved.
 # Synced by: leetie
