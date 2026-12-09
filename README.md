@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 30 Solved
+## Progress Summary: 31 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -26,6 +26,7 @@
 | pascals-triangle-ii | Pascal's Triangle II | Easy | python | [Problem](https://leetcode.com/problems/pascals-triangle-ii/) | [Solution](./solutions/Easy/0119-pascals-triangle-ii/solution.py) |
 | path-sum | Path Sum | Easy | python | [Problem](https://leetcode.com/problems/path-sum/) | [Solution](./solutions/Easy/0112-path-sum/solution.py) |
 | path-sum-ii | Path Sum II | Medium | python | [Problem](https://leetcode.com/problems/path-sum-ii/) | [Solution](./solutions/Medium/0113-path-sum-ii/solution.py) |
+| permutation-sequence | Permutation Sequence | Hard | python | [Problem](https://leetcode.com/problems/permutation-sequence/) | [Solution](./solutions/Hard/0060-permutation-sequence/solution.py) |
 | populating-next-right-pointers-in-each-node | Populating Next Right Pointers in Each Node | Medium | python | [Problem](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/) | [Solution](./solutions/Medium/0116-populating-next-right-pointers-in-each-node/solution.py) |
 | populating-next-right-pointers-in-each-node-ii | Populating Next Right Pointers in Each Node II | Medium | python | [Problem](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/) | [Solution](./solutions/Medium/0117-populating-next-right-pointers-in-each-node-ii/solution.py) |
 | regular-expression-matching | Regular Expression Matching | Hard | python | [Problem](https://leetcode.com/problems/regular-expression-matching/) | [Solution](./solutions/Hard/0010-regular-expression-matching/solution.py) |
