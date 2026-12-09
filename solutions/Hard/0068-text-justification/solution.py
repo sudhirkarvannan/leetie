@@ -3,8 +3,8 @@
 # Difficulty: Hard
 # Tags     : Array, String, Simulation
 # Link     : https://leetcode.com/problems/text-justification/
-# Runtime  : 0 ms (beats 100%)
-# Memory   : 12232000 (beats 26%)
+# Runtime  : 0 ms (beats 0%)
+# Memory   : 12212000 (beats 0%)
 # Language : python
 # Copyright: (c) 2026 sudhirpvt00-cmd. All rights reserved.
 # Synced by: leetie
